@@ -1,0 +1,10 @@
+#!/bin/bash
+echo "enter a value"
+read num
+if [ $num%2==0]
+then 
+echo "Its an even"
+else
+then 
+echo "its an odd"
+fi
