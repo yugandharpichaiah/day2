@@ -4,7 +4,10 @@ read num
 if [ $num%2==0]
 then 
 echo "Its an even"
-else
+elif
 then 
 echo "its an odd"
+else
+then 
+echo "Default values"
 fi
